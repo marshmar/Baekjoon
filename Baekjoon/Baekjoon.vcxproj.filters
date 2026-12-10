@@ -648,5 +648,8 @@
     <ClCompile Include="..\Programmers\11000_G4_강의실 배정.cpp">
       <Filter>소스 파일</Filter>
     </ClCompile>
+    <ClCompile Include="13460 구슬 탈출2.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
